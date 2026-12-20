@@ -1,0 +1,47 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #17212b;
+  background: #f3f5f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.shell {
+  display: grid;
+  min-height: 100vh;
+  padding: 24px;
+  place-items: center;
+}
+
+.card {
+  width: min(100%, 560px);
+  padding: 40px;
+  border: 1px solid #dfe5eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 48px rgb(23 33 43 / 8%);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #506477;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 { margin: 0; font-size: clamp(2.5rem, 8vw, 4rem); }
+.description { margin: 8px 0 32px; color: #506477; line-height: 1.5; }
+.connection { display: flex; align-items: center; gap: 10px; margin: 0; font-weight: 600; }
+.connection__dot { width: 10px; height: 10px; border-radius: 50%; background: #8492a0; }
+.connection--connected .connection__dot { background: #20834b; }
+.connection--unavailable .connection__dot { background: #b43a35; }
